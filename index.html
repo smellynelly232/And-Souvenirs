@@ -1,31 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="canonical" href="https://www.andsouvenirs.com/">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Meet &amp; Souvenirs, Raleigh's handmade vintage photo booth for flea market visits, weddings, and private events. Book a charming photo strip experience.">
+<meta name="description" content="&amp; Souvenirs is Raleigh's handmade vintage photo booth for weddings, private parties, and flea markets. Book your photo strip experience.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#F3E7D6">
+<link rel="icon" href="images/brand-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <title>&amp; Souvenirs | Vintage Photo Booth in Raleigh, NC</title>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="&amp; Souvenirs">
 <meta property="og:title" content="&amp; Souvenirs | Vintage Photo Booth in Raleigh, NC">
 <meta property="og:description" content="A handmade, vintage-inspired photo booth for Raleigh market days, weddings, and private parties.">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://www.andsouvenirs.com/">
+<meta property="og:image" content="https://www.andsouvenirs.com/images/social-preview.jpg">
+<meta property="og:image:alt" content="The &amp; Souvenirs photo booth setup with pink chairs and photo equipment in a brick-walled event space">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   "name": "& Souvenirs",
   "description": "A handmade, vintage-inspired photo booth in Raleigh, North Carolina, available for market days, weddings, and private parties.",
-  "areaServed": {
-    "@type": "City",
-    "name": "Raleigh",
-    "containedInPlace": {
-      "@type": "State",
-      "name": "North Carolina"
-    }
+  "url": "https://www.andsouvenirs.com/",
+  "image": "https://www.andsouvenirs.com/images/social-preview.jpg",
+  "logo": "https://www.andsouvenirs.com/images/brand-mark.svg",
+  "priceRange": "$",
+  "areaServed": [
+    { "@type": "City", "name": "Raleigh", "containedInPlace": { "@type": "State", "name": "North Carolina" } },
+    { "@type": "City", "name": "Cary", "containedInPlace": { "@type": "State", "name": "North Carolina" } },
+    { "@type": "City", "name": "Durham", "containedInPlace": { "@type": "State", "name": "North Carolina" } },
+    { "@type": "City", "name": "Chapel Hill", "containedInPlace": { "@type": "State", "name": "North Carolina" } }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Photo booth services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "name": "Market photo booth session",
+        "price": "8.00",
+        "priceCurrency": "USD",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Photo booth session with two photo strips and an emailed digital copy"
+        }
+      },
+      {
+        "@type": "Offer",
+        "name": "Wedding and private event photo booth booking",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Vintage photo booth rental for weddings and private parties"
+        }
+      }
+    ]
   },
   "email": "thejamsonestate@gmail.com",
   "sameAs": [
@@ -35,12 +66,11 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Jost:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<!-- ============ NAV BAR — logo text + top menu links ============ -->
 <header>
   <nav class="wrap">
     <div class="logo">& Souvenirs</div>
@@ -59,15 +89,12 @@
   </nav>
 </header>
 
-<!-- ============ HERO main headline, subtext, and the two buttons up top ============ -->
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <!-- small label above the headline -->
       <span class="eyebrow">& Souvenirs Raleigh, NC * vintage photo booth</span>
-      <!-- main headline -->
-      <h1>a real <span class="script">souvenir.</span></h1>
-      <p class="lede">We built our own photo booth by hand with wood, lace, and charm. Currently at The Raleigh market, and now booking weddings &amp; private parties.</p>
+      <h1>Vintage photo booth rental in <span class="script">Raleigh, NC.</span></h1>
+      <p class="lede">Book our handmade vintage photo booth for Raleigh weddings and private parties. Built with wood, lace, and charm, it creates keepsake photo strips. Find us at different markets around the triangle.</p>
       <div class="cta-row">
         <a class="ticket" href="#contact">Book the Booth</a>
         <a class="ticket ghost" href="#services">See What's Included</a>
@@ -77,7 +104,7 @@
     <div class="strip-wrap">
       <div>
         <div class="photostrip-photo">
-          <img src="images/photo-strip.jpeg" alt="& Souvenirs vintage photo strip" onerror="this.style.display='none'; this.parentElement.classList.add('photostrip-photo--empty');">
+          <img src="images/photo-strip.jpeg" alt="& Souvenirs vintage photo strip" width="613" height="1695" fetchpriority="high" onerror="this.style.display='none'; this.parentElement.classList.add('photostrip-photo--empty');">
           <span class="photostrip-photo__label">photo strip image </span>
         </div>
         <div class="strip-caption">& Souvenirs * est. 2026</div>
@@ -86,27 +113,24 @@
   </div>
 </section>
 
-<div class="perf"></div> <!-- decorative dashed "tear line" between sections -->
+<div class="perf"></div>
 
-<!-- ============ ABOUT the two booth-description cards + the why it's different paragraphs ============ -->
 <section class="about" id="about">
   <div class="wrap about-grid">
     <div>
-      <!-- card 1: describe booth #1 here -->
       <div class="booth-card">
-        <h3>Our Market Setup</h3>
-        <p>A handmade, vintage inspired mobile photo booth housed within a 10x10 canopy lined with lace curtains. Our enclosed booth has a pink velvet curtain with two seats. Guests duck in two or three at a time for the classic photo strip experience.</p>
+        <h2>Our Market Setup</h2>
+        <p>A handmade, vintage-inspired mobile photo booth housed within a 10x10 canopy lined with lace curtains. Our enclosed booth has a pink velvet curtain with two seats. Guests duck in two or three at a time for the classic photo strip experience.</p>
       </div>
       <div class="booth-card">
-        <h3>The Events Booth</h3>
-        <p>Built to look like it's been at the party for decades.</p>
+        <h2>The Events Booth</h2>
+        <p>Built to look like it's been at the party for decades. Our vintage photo booth runs entirely on a portable power station, so we can set up anywhere in Raleigh, indoors or out, without needing a wall outlet. You can go with our signature pink booth on its own for a whimsical enclosed session, or a classic single backdrop/layered custom setup with lace valances and decor on our dual-rod stand. Depending on the package you choose, we offer digital-only galleries, unlimited instant 2×6 prints with custom-designed strips, or keepsake magnetic frames so your guests can take home a real souvenir.</p>
       </div>
     </div>
-    <!-- right hand why it's different story copy -->
     <div class="about-copy">
       <span class="eyebrow">Why We're different</span>
       <h2 style="margin:14px 0 20px; font-size:clamp(28px,3.2vw,38px); line-height:1.1;">Most booths today are the same white pop-up shell.</h2>
-      <p>We started this at The Raleigh Market after building our own photobooth shell.No franchise kits, just a booth and a printer.</p>
+      <p>We started setting up at The Raleigh Market after building our own photo booth shell. No franchise kits, just a booth and a printer.</p>
       <p>That same handmade and lived-in look is what we're bringing to weddings and private parties: something guests actually stop and pose for, and a strip worth keeping in a wallet or on a fridge along with their own digital download.</p>
     </div>
   </div>
@@ -114,98 +138,122 @@
 
 <div class="perf"></div>
 
-<!-- ============ SERVICES — the two offer cards (market days / weddings) + pricing receipt ============ -->
 <section id="services">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Book us</span>
-      <h2>Two ways to hop in the booth</h2>
+      <h2>Vintage photo booth rentals for markets, weddings &amp; parties</h2>
     </div>
-    <div class="services-grid">
-      <!-- offer card 1: market / pop-up days. tag is the little badge in the corner -->
-      <div class="svc">
-        <span class="tag">Live now</span>
-        <h3>Markets &amp; pop-up days</h3>
-        <p>Find us set up at the Raleigh flea market, with more markets coming.</p>
-        <ul>
-          <li><span>Two 2×6 strips</span><span>included</span></li>
-          <li><span>Digital copy, emailed</span><span>included</span></li>
-          <li><span>Magnetic frames</span><span>add-on</span></li>
-        </ul>
+    <div class="market-rate">
+      <div class="market-rate__intro">
+        <span class="eyebrow">Market days</span>
+        <h3>Walk-up sessions</h3>
+        <p>Simple per-session pricing at markets and pop-ups.</p>
       </div>
-      <!-- offer card 2: weddings / private parties -->
-      <div class="svc pink">
-        <span class="tag">Now booking</span>
-        <h3>Weddings &amp; Private Parties</h3>
-        <p>We'll bring our photo booth to your reception, birthday, or event and run it for the night.</p>
-        <ul>
-          <li><span>Unlimited strips for guests</span><span>included</span></li>
-          <li><span>Custom strip design</span><span>on request</span></li>
-          <li><span>Full evening or set block</span><span>your choice</span></li>
-        </ul>
-      </div>
+      <div class="market-rate__price"><strong>$8</strong><span>per session</span></div>
+      <ul class="market-rate__details">
+        <li>Two 2×6 photo strips</li>
+        <li>Digital copy emailed</li>
+        <li>Magnetic frame available for +$4</li>
+      </ul>
     </div>
 
-    <!-- pricing "receipt" card — update these lines whenever pricing changes -->
-    <div class="receipt-wrap">
-      <div class="receipt">
-        <h4>What you walk away with</h4>
-        <div class="sub">& Souvenirs * per session</div>
-        <div class="receipt-line"><span>Two photo strips</span><span>$8</span></div>
-        <div class="receipt-line"><span>Emailed digital copy</span><span>incl.</span></div>
-        <div class="receipt-line"><span>Magnetic frames</span><span>+$4</span></div>
-        <div class="receipt-total"><span>A real souvenir</span><span>✓</span></div>
-        <div class="receipt-foot">market pricing shown * event pricing quoted per booking</div>
+    <div class="event-pricing">
+      <div class="section-head">
+        <span class="eyebrow">Weddings &amp; private events</span>
+        <h3>Choose your package</h3>
+        <p>Hourly rates, with each level adding more for your guests.</p>
       </div>
+      <div class="package-shared">
+        <h4>Included in every package</h4>
+        <ul>
+          <li>Custom photo strip design</li>
+          <li>Digital photo strips emailed immediately</li>
+          <li>Choice of backdrop or pink velvet enclosed booth</li>
+          <li>Online gallery of all event photos, delivered after the event</li>
+        </ul>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <div class="package-card__head">
+            <h4>Digital Package</h4>
+            <p class="package-price"><strong>$150</strong><span>/ hour</span></p>
+          </div>
+          <p class="package-step">No prints</p>
+          <p>All the shared features above, with digital delivery only.</p>
+        </article>
+        <article class="package-card package-card--featured">
+          <div class="package-card__head">
+            <h4>Classic Print Package</h4>
+            <p class="package-price"><strong>$250</strong><span>/ hour</span></p>
+          </div>
+          <p class="package-step">Everything in Digital, plus</p>
+          <ul>
+            <li>Unlimited physical prints on-site for all sessions</li>
+          </ul>
+        </article>
+        <article class="package-card">
+          <div class="package-card__head">
+            <h4>The Keepsake Experience</h4>
+            <p class="package-price"><strong>$350</strong><span>/ hour</span></p>
+          </div>
+          <p class="package-step">Everything in Classic, plus</p>
+          <ul>
+            <li>Frame decorating station with gems and stickers</li>
+            <li>One clear magnetic frame per guest to decorate and display their photo strip</li>
+          </ul>
+        </article>
+      </div>
+      <p class="package-disclaimer">Rates include setup and takedown. Minimum booking requirements, travel outside the Raleigh area, and custom backdrop add-ons may vary. Reach out for an exact quote.</p>
+      <p class="package-booking">Need a quote? <a href="mailto:thejamsonestate@gmail.com?subject=Photo%20Booth%20Event%20Quote">Send your event date, venue, and guest count.</a></p>
     </div>
   </div>
 </section>
 
 <div class="perf"></div>
 
-<!-- ============ GALLERY — click any image to view it larger ============ -->
 <section class="gallery-section" id="gallery">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Little moments</span>
-      <h2>On the move!</h2>
+      <h2>Vintage photo booth moments around Raleigh</h2>
     </div>
     <div class="gallery-grid">
-      <button class="gallery-item" type="button" data-src="images/Decorating.jpeg" aria-label="View gallery photo 2">
-        <img src="images/thumbs/Decorating.jpg" alt="Decorating the & Souvenirs photo booth" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Decorating.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/decorating-booth.jpeg" aria-label="View photo: Decorating the booth">
+        <img src="images/thumbs/decorating-booth.jpg" alt="Decorating the & Souvenirs photo booth" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Decorating the booth</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/Flea flower Table.jpeg" aria-label="View gallery photo 3">
-        <img src="images/thumbs/Flea flower Table.jpg" alt="The flea market flower table" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Flea flower Table.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/flea-market-flower-table.jpeg" aria-label="View photo: Flower table at the flea market">
+        <img src="images/thumbs/flea-market-flower-table.jpg" alt="The flea market flower table" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Flower table at the flea market</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/Flea.jpeg" aria-label="View gallery photo 4">
-        <img src="images/thumbs/Flea.jpg" alt="The & Souvenirs booth at the flea market" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Flea.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/flea-market-booth.jpeg" aria-label="View photo: The &amp; Souvenirs booth at the flea market">
+        <img src="images/thumbs/flea-market-booth.jpg" alt="The & Souvenirs booth at the flea market" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">The booth at the flea market</span>
       </button>
- <button class="gallery-item" type="button" data-src="images/Flea decor 2.jpeg" aria-label="View gallery photo 10">
-        <img src="images/thumbs/Flea decor 2.jpg" alt="More flea market decor for the & Souvenirs booth" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Flea decor 2.jpeg</span>
+ <button class="gallery-item" type="button" data-src="images/flea-market-decor-2.jpeg" aria-label="View photo: Flea market booth decor">
+   <img src="images/thumbs/flea-market-decor-2.jpg" alt="More flea market decor for the & Souvenirs booth" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Flea market booth decor</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/gallery-2.jpeg" aria-label="View gallery photo 5">
-        <img src="images/thumbs/gallery-2.jpg" alt="A moment from the & Souvenirs photo booth" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>gallery-2.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/photo-booth-moment.jpeg" aria-label="View photo: Photo booth moment">
+        <img src="images/thumbs/photo-booth-moment.jpg" alt="A moment from the & Souvenirs photo booth" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">A photo booth moment</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/IMG_5514.jpeg" aria-label="View gallery photo 6">
-        <img src="images/thumbs/IMG_5514.jpg" alt="A photo from the & Souvenirs booth" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>IMG_5514.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/vintage-photo-booth-event-setup.jpeg" aria-label="View vintage photo booth event setup">
+        <img src="images/thumbs/vintage-photo-booth-event-setup.jpg" alt="The & Souvenirs vintage photo booth set up in a brick-walled event space" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Vintage booth at an event</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/Patchwork setup.jpeg" aria-label="View gallery photo 7">
-        <img src="images/thumbs/Patchwork setup.jpg" alt="The patchwork photo booth setup" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Patchwork setup.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/patchwork-photo-booth-setup.jpeg" aria-label="View photo: Patchwork booth setup">
+        <img src="images/thumbs/patchwork-photo-booth-setup.jpg" alt="The patchwork photo booth setup" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Patchwork booth setup</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/Shell on Floor.jpeg" aria-label="View gallery photo 8">
-        <img src="images/thumbs/Shell on Floor.jpg" alt="The handmade booth shell" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Shell on Floor.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/handmade-photo-booth-shell.jpeg" aria-label="View photo: Handmade booth shell">
+        <img src="images/thumbs/handmade-photo-booth-shell.jpg" alt="The handmade booth shell" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">The handmade booth shell</span>
       </button>
-      <button class="gallery-item" type="button" data-src="images/Flea decor 1.jpeg" aria-label="View gallery photo 9">
-        <img src="images/thumbs/Flea decor 1.jpg" alt="Flea market decor for the & Souvenirs booth" loading="lazy" decoding="async">
-        <span class="gallery-placeholder">Add<br>Flea decor 1.jpeg</span>
+      <button class="gallery-item" type="button" data-src="images/flea-market-decor-1.jpeg" aria-label="View photo: Flea market decorations">
+        <img src="images/thumbs/flea-market-decor-1.jpg" alt="Flea market decor for the & Souvenirs booth" width="540" height="720" loading="lazy" decoding="async">
+        <span class="gallery-placeholder">Flea market decorations</span>
       </button>
 
     </div>
@@ -224,7 +272,6 @@
 
 <div class="perf"></div>
 
-<!-- ============ INSTAGRAM CTA — dark band linking out to your IG. The 6-cell grid is decorative color blocks, not real photos ============ -->
 <section class="ig-section">
   <div class="wrap ig-flex">
     <div class="ig-copy">
@@ -233,21 +280,17 @@
       <p>Strips, setups, and where to find us next ･ ｡ﾟ☆: *.☽ .* :☆ﾟ. </p>
       <p><a class="ig-handle" href="https://www.instagram.com/and.souvenirs/" target="_blank" rel="noopener">@and.souvenirs ↗</a></p>
     </div>
-    <!-- Real photo grid. Put 6 images in an "images" folder next to this file,
-         named ig-1.jpg through ig-6.jpg (or edit the filenames below to match yours).
-         Until real photos are added, this falls back to the colored placeholder blocks. -->
-    <div class="ig-grid">
-      <div class="ig-cell" style="background-image:url('images/ig-1.jpg')"><span>smile</span></div>
-      <div class="ig-cell" style="background-image:url('images/ig-2.jpg')"><span>✦</span></div>
-      <div class="ig-cell" style="background-image:url('images/ig-3.jpg')"><span>wave</span></div>
-      <div class="ig-cell" style="background-image:url('images/ig-4.jpg')"><span>✦</span></div>
-      <div class="ig-cell" style="background-image:url('images/ig-5.jpg')"><span>kiss</span></div>
-      <div class="ig-cell" style="background-image:url('images/ig-6.jpg')"><span>✦</span></div>
+    <div class="ig-grid" aria-hidden="true">
+      <div class="ig-cell"><span>smile</span></div>
+      <div class="ig-cell"><span>✦</span></div>
+      <div class="ig-cell"><span>wave</span></div>
+      <div class="ig-cell"><span>✦</span></div>
+      <div class="ig-cell"><span>kiss</span></div>
+      <div class="ig-cell"><span>✦</span></div>
     </div>
   </div>
 </section>
 
-<!-- ============ FOOTER / CONTACT — heading + email/instagram/location list ============ -->
 <footer id="contact">
   <div class="wrap">
     <div class="contact-grid">
@@ -256,14 +299,13 @@
         <h2>Planning a wedding, party, or market spot for us?</h2>
       </div>
       <div class="contact-list">
-        <!-- ⚠️ swap in your real email address on both sides of this line -->
-        <a href="mailto:thejamsonestate@gmail.com"><span class="k">Email</span>Thejamsonestate@gmail.com</a>
+        <a href="mailto:thejamsonestate@gmail.com"><span class="k">Email</span>thejamsonestate@gmail.com</a>
         <a href="https://www.instagram.com/and.souvenirs/" target="_blank" rel="noopener"><span class="k">Instagram</span>@and.souvenirs</a>
         <a href="#about"><span class="k">Raleigh, North Carolina</span>Born and Raised</a>
       </div>
     </div>
     <div class="foot-bottom wrap" style="padding-left:0;padding-right:0;">
-      <span>© & souvenirs</span>
+      <span>© 2026 &amp; Souvenirs</span>
       <span>photo strips</span>
     </div>
   </div>
@@ -304,7 +346,7 @@
     lightboxCaption.textContent = `Photo ${activeGalleryIndex + 1} of ${galleryItems.length}`;
     lightboxImage.onerror = () => {
       lightboxImage.hidden = true;
-      lightboxCaption.textContent = `Add ${item.dataset.src} to the images folder`;
+      lightboxCaption.textContent = 'This photo is unavailable right now.';
     };
   }
 
